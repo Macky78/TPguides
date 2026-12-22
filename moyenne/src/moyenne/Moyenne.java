@@ -4,6 +4,8 @@
  */
 package moyenne;
 
+import java.util.Scanner;
+
 /**
  *
  * @author abuca
@@ -14,7 +16,16 @@ public class Moyenne {
      * @param args the command line arguments
      */
     public static void main(String[] args) {
-        // TODO code application logic here
+        Scanner sc = new Scanner(System.in);
+        
+        System.out.print("Note1 : ");
+        double n1 = sc.nextDouble();
+        
+        System.out.print("Note2 : ");
+        double n2 = sc.nextDouble();
+        
+        System.out.println("Notes saisies : " + n1 + "et" + n2);
+        sc.close();
     }
     
 }
