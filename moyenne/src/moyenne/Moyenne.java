@@ -24,7 +24,8 @@ public class Moyenne {
         System.out.print("Note2 : ");
         double n2 = sc.nextDouble();
         
-        System.out.println("Notes saisies : " + n1 + "et" + n2);
+        double moyenne = (n1 + n2) /2;
+        System.out.println("Moyenne : " + moyenne);
         sc.close();
     }
     
